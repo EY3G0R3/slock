@@ -55,7 +55,7 @@ struct xrandr {
 	int errbase;
 };
 
-#include "config.h"
+#include "config.def.h"
 
 Imlib_Image image;
 
